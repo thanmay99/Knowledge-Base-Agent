@@ -1,0 +1,15 @@
+streamlit
+langchain>=0.1.0
+openai
+chromadb
+pypdf
+python-dotenv
+tqdm
+langchain-openai
+langchain-community
+langchain-huggingface
+faiss-cpu
+pdfplumber
+sentence-transformers
+torch
+watchdog
